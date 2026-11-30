@@ -6,3 +6,5 @@ while not nombre_usuario:
   nombre_usuario = input("Proporcione su nombre de usuario: ")
 
 print(f"Nombre de usuario válido: {nombre_usuario}")
+
+print("Saliendo del sistema")
