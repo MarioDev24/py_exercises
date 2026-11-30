@@ -1,4 +1,5 @@
 # 🐍 Ejercicios de Python
+# Para uso personal
 
 Bienvenido a este repositorio de ejercicios de **Python**, creado con fines de práctica y aprendizaje. Aquí encontrarás ejemplos y actividades orientadas a reforzar conceptos fundamentales de programación, desde los temas más básicos hasta estructuras y técnicas más avanzadas.
 
