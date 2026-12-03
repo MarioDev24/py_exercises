@@ -9,4 +9,4 @@ print(f"Nombre de usuario válido: {nombre_usuario}")
 
 print("Saliendo del sistema... hasta pronto!")
 
-print("Sigue con e siguiente ejercicio")
+print("Sigue con el siguiente ejercicio")
