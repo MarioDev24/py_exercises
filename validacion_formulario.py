@@ -8,3 +8,5 @@ while not nombre_usuario:
 print(f"Nombre de usuario válido: {nombre_usuario}")
 
 print("Saliendo del sistema... hasta pronto!")
+
+print("Sigue con e siguiente ejercicio")
