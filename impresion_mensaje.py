@@ -7,4 +7,4 @@ numero_repeticiobes = int(input('Proporciona el número de repeticiones: '))
 # Vamos a iterar sobre el rango de repeticiones.
 
 for i in range(numero_repeticiobes):
-    print(f' {i} - {mensaje}')
+    print(f' {i + 1} - {mensaje}')
